@@ -1,0 +1,27 @@
+
+--- Daily units (int) ---
+Data: 120, 135, 128, 150, 142, 160, 155
+Max: 160  Min: 120  Average: 141.43
+3-point moving average: 127.67, 137.67, 140.00, 150.67, 152.33
+
+--- Closing price (float) ---
+Data: 101.50, 103.20, 99.80, 105.40, 107.10, 104.60
+Max: 107.10  Min: 99.80  Average: 103.60
+3-point moving average: 101.50, 102.80, 104.10, 105.70
+
+--- Turnover (double) ---
+Data: 1250000.75, 1380000.50, 1195000.25, 1500000.00, 1425000.90
+Max: 1500000.00  Min: 1195000.25  Average: 1350000.48
+3-point moving average: 1275000.50, 1358333.58, 1373333.72
+
+=== Comparison table ===
+Data set                       Max             Min         Average
+------------------------------------------------------------------
+Units (int)                    160             120          141.43
+Price (float)               107.10           99.80          103.60
+Turnover (double)       1500000.00      1195000.25      1350000.48
+
+=== Exception handling ===
+Caught: Series is empty
+Caught: Invalid moving-average window: 0
+Caught: Invalid moving-average window: 10
